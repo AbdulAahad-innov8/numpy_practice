@@ -1,56 +1,53 @@
-## NumPy Practice
+# NumPy Practice
 
-A learning repository focused on NumPy, Python's fundamental library for numerical computing and array manipulation.
+A hands-on repository documenting my practice with NumPy, the Python library used for numerical computing and array manipulation.
 
-This repository documents my progress in strengthening Python fundamentals and developing the numerical computing skills required for Machine Learning and AI Engineering.
+The repository currently contains a Jupyter notebook with examples covering core NumPy operations.
 
 ## Topics Covered
 
-- NumPy array creation and initialization
-- Array indexing and slicing
-- Array dimensions and shapes
-- Array operations and arithmetic
-- Working with numerical data
-- Essential NumPy methods and functions
+- Creating NumPy arrays from Python lists
+- Generating arrays with `arange`, `zeros`, `ones` and `linspace`
+- Generating random values
+- Understanding array shape, size and data type
+- Using methods such as `min`, `max`, `sum`, `mean`, `std`, `argmin` and `argmax`
+- Reshaping arrays
 
-Topics will be updated as I continue learning and practicing.
-
-## Technologies Used
+## Tools and Technologies
 
 - Python
 - NumPy
 - Jupyter Notebook
-- Visual Studio Code
 
-## Project Structure
+## Getting Started
 
+Clone the repository:
 
-numpy-practice/
-├── Arrays.ipynb
-└── README.md
+```bash
+git clone https://github.com/AbdulAahad-innov8/numpy_practice.git
+cd numpy_practice
+```
 
+Install NumPy:
 
-## Learning Objectives
+```bash
+python -m pip install numpy
+```
 
-- Build a strong foundation in numerical computing with Python.
-- Understand array manipulation and numerical operations.
-- Develop the skills required for Machine Learning.
-- Practice Python through hands-on coding examples.
-- Track my learning progress toward becoming an AI Engineer.
+Open the notebook in Jupyter:
 
-## Learning Resource
+```bash
+python -m pip install notebook
+jupyter notebook
+```
 
-This repository includes a notebook based on the following learning resource:
+Then open the notebook file in the repository.
 
-[NumPy YouTube - Arrays.ipynb](https://github.com/AkarshVyas/NumPy-Youtube/blob/main/Arrays.ipynb)
+## Purpose
 
-Original learning materials are credited to their author.
+This repository is part of my Python learning journey and reflects practical work with numerical computing concepts that are useful in data analysis and machine learning.
 
-## About Me
+## Author
 
-I am learning AI Engineering and strengthening my foundation in Python, NumPy, Machine Learning and Generative AI through consistent practice and projects.
-
-GitHub: https://github.com/AbdulAahad-innov8
-
-
-This repository is part of my ongoing journey toward becoming an AI/ML Engineer.
+**Abdul Aahad**  
+[GitHub Profile](https://github.com/AbdulAahad-innov8)
