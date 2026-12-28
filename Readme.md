@@ -19,6 +19,14 @@ The repository currently contains a Jupyter notebook with examples covering core
 - NumPy
 - Jupyter Notebook
 
+## Project Structure
+
+```text
+numpy_practice/
+├── Arrays.ipynb.ipynb
+└── Readme.md
+```
+
 ## Getting Started
 
 Clone the repository:
@@ -28,20 +36,27 @@ git clone https://github.com/AbdulAahad-innov8/numpy_practice.git
 cd numpy_practice
 ```
 
-Install NumPy:
+Install NumPy and Jupyter Notebook:
 
 ```bash
-python -m pip install numpy
+python -m pip install numpy notebook
 ```
 
-Open the notebook in Jupyter:
+Start Jupyter:
 
 ```bash
-python -m pip install notebook
 jupyter notebook
 ```
 
-Then open the notebook file in the repository.
+Then open `Arrays.ipynb.ipynb` from the repository.
+
+## Learning Resource
+
+The notebook was practised with reference to this learning resource:
+
+[NumPy YouTube – Arrays notebook](https://github.com/AkarshVyas/NumPy-Youtube/blob/main/Arrays.ipynb)
+
+Original learning material is credited to its author.
 
 ## Purpose
 
